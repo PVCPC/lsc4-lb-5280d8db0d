@@ -80,7 +80,7 @@ button.mini { font-size: 12px; padding: 3px 10px; }
 .set-row input:invalid { border-color: var(--wasted); }
 .wrap { width: min(1320px, calc(100% - 40px)); margin-inline: auto; }
 .muted { color: var(--muted); } .small { font-size: 12px; } .num { font-variant-numeric: tabular-nums; }
-.top { position: sticky; top: 0; z-index: 5; background: rgba(8, 9, 12, .72); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+.top { position: sticky; top: 0; z-index: 5; background: rgba(8, 9, 12, .92); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
 .top-in { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 58px; }
 .brand { font-family: var(--gta); font-size: 22px; font-weight: 800; letter-spacing: .01em; display: flex; align-items: center; gap: 10px; white-space: nowrap; }
 .brand b { font-family: var(--display); font-size: 16px; letter-spacing: -.01em; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
